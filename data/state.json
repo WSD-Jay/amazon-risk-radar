@@ -1,8 +1,6 @@
 {
   "seen": [
-    "https://sellercentral.amazon.com/seller-forums/discussions/t/862bda9b-067f-42b7-89ee-4f1163f9b8db",
     "https://sellercentral.amazon.com/seller-forums/discussions/t/e4d34700-cb8b-4cca-9d89-cc2ba08b314d",
-    "https://sellercentral.amazon.com/seller-forums/discussions/t/747fa228-8b28-4949-b3b1-0c6b94e6e65c",
     "https://advertising.amazon.com/resources/whats-new/sponsored-product-ads-on-audible?ref_=a20m_us_wn_gw",
     "https://advertising.amazon.com/resources/whats-new/authors-can-now-advertise-audiobooks?ref_=a20m_us_wn_gw",
     "https://advertising.amazon.com/resources/whats-new/dva-plus-open-beta?ref_=a20m_us_wn_gw",
@@ -44,6 +42,7 @@
     "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
     "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
     "https://www.cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DcnpxcXBETjhHekUyWDJiaWRTSk1Uek5rc2lBd1hhMktqZjhQNHp4bUdZX3V0V1pscGJrZm1JRGhjVkg3MVRpal9mVGEyUlhZVDZzVW9lQ0NMMTYzclQ0MXZPQzB5eExMTzRsZ3dR0gFzQVVfeXFMTlJUNWUyQkpIbTBTRnVRUkI3WmNBRHVJRnh6LTY0ODhLUGdfc0VLMlJGeUVqb1FOcjF2VTQ5eXQtRFRxSHd1RVFVRzB4UGZIMGxOS3h5TmY2SmxkRS1wVUlaMC05ZXhVVXhwUy1jRVpBdDA0UQ?oc=5",
     "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
     "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
     "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
@@ -74,6 +73,17 @@
     "http://www.customs.gov.cn/customs/2026-12/15/article_2026121515021597400.html",
     "http://www.customs.gov.cn/customs/2026-12/07/article_2026120718123973034.html",
     "http://www.customs.gov.cn/customs/2026-12/07/article_2026120718105267861.html",
+    "https://www.maersk.com/news/articles/2026/12/15/gemini-cooperation-east-west-network-optimisation",
+    "https://www.maersk.com/news/articles/2026/12/09/maersk-cimc-wetrans-logistics-joint-venture-tianjin-china",
+    "https://www.maersk.com/news/articles/2026/12/08/latin-america-market-update-december",
+    "https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december",
+    "https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december",
+    "https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december",
+    "https://www.maersk.com/news/articles/2026/11/30/maersk-ikea-partner-electrify-hinterland-transports-spain",
+    "https://www.maersk.com/news/articles/2026/12/29/qilin-service-blanking-jpo-aquarius-701s-703n",
+    "https://www.maersk.com/news/articles/2026/12/28/post-lunar-new-year-blank-sailings-asia-shuttle-services",
+    "https://www.maersk.com/news/articles/2026/12/29/puerto-quetzal-guatemala-updated-storage-dd-policy",
+    "https://www.maersk.com/news/articles/2026/12/28/peak-season-surcharge-revision-far-east-asia-north-europe-lcl",
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/price-announcement-trade-from-india-and-pakistan-to-europe",
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/schedule-update-trade-from-asia-to-usa",
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/ghana-important-update-on-cargo-release-procedures",
@@ -81,13 +91,15 @@
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/eu-price-announcement-trade-from-europe-to-australia-and-new-zealand",
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/america-service-rotation-change-trade-asia-to-us-east-coast",
     "https://www.msc.com/en/newsroom/customer-advisories/2026/december/schedule-update-trade-asia-to-usa",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGFRRVNEc292dURtYnAwaWJ1ekhiaDh4a1VZRVdWS2hIYk5XNi1uR1BRT01iLWdhU3NZc0lHcFItdWhMbExzQS1iNXNmVUZFZkI0MmJRek1ueXgxMmRNdXFzTFgyRkNsZGlORkRDMEJNUkIxVTlpOEhFMm85S2pMRV9GajlKcGVickRyMw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa3gtT09rcTlZT3NVMnFfQ2szNmNBSnVHWF9yS2VVbzJ5OXNrVnhPeW0xcmV6aHIyTXhzVFBNWVREYXppc25FblFYTHpRdTNNUDRhZms4YlBEa0k0UXN6N2t4RDBXQ1FqVmpfTS0xd3pWdVVjMWVjZVhkRDlsTUZRempyUFJoR195RmdfMQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQUxIMUpIUEFSVjdQVm55N09sUTlKRGNURTVZa3JmbkFPZk1WWWNfYi03Y1VPTFRNa2Q0UVoyX1B1YUZHZmJoNFcwQlltX0xrRTNWc20wSm9MZDc5NVBCdFBXakNMQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14MkQwb3I0TWxfLU5Pek02SEdqcGdGOHU0Q2MtTWNEMEFucmp6TllTSUhPcUR2RGFZcDVnYUtxeEowRUZhRnNmWThWXzdFZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CdmRabi05cGFtN21TNXk3TEsxMF9hSFBaX3ByVjhhQlFtNURIZS1YQ3NLQlBiSXI1UkdBN0I3ejV6Q2laTUtxMGxra2lPbXllcnR0bXFTUzZycld2?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeklOd2NXTFMyX2VjZjJYMlhHb0I3RVBRZnlTTWU4TVZqZ3E3djdJOWNvRDVpR2UwRHpVNFdpTFF5cHQ2U2NYbEZKODZfWHRtakNaMHdwWXBsOW1xMExxN3NfRG5KNUZmczhTdEQxdGVIY2prbTJkMnZJalJIOWEzSGFTZmNfblIteHYzag?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnpsMUpOZS10VFcyRnNIU19TdF80anl3TXh0bG8wVENnUG45a05Td3BuOUJaZGtEMXlrOHUtVFZoX2RBaDNGZEJpUjBhdC1uM3BOUGZDUjN4bjNSOWFIVVNVdkcxZHU3NG5ic09EWWVCRWJKY1hfTEZ1Tk42OUJGLXNVdHZQUlFF?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXlmUHJZemk4MHFTbXZ1WkRaRXIxWmJDcUdzT0EyVHg3czJQRjhVNHZCMDE0U2NlZzJ4OEtDN29rOTNFa3VPWndHTE5scDNRaTZZenE3RTUtRlI5YlNWLWRaeHNkdmI0OXRZMGpOWVhfMkI0TG9tUFpRSkp6am9MTXByNVJhVGYxTzJTZ21yakdMZzlGRTdCaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNODhDTllGYjJCZnpoVzAwNVgyV2N4YTdUQ1NydWllLV9rZXgxZXVkTENnSDZGY0hKY0JCRjB2aWtFYmhfY1RlUWVDdW8?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZk1NZDJpVHVHTnZOQjQ0eExYZXI0ZUx4ME1lWE5kb1RXNWxMQS1KQzQzUmtnbEZqa1NHWFd5bkJkYjJUU0lfeXBoaDhLU1Q4T3lF?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkM4SXV3WkcwNGdIakgzdUZyS00xZWtDek91SzloYjlGT192eWZFNUZUeE1pSEVUajRJLTdKRTB6Nzc2OUZvSUhId3J5MnFsd01sRmY3ZUJUVUNuUEhpVkM1b0pOejM3T2JiUk1xYWVTNG13X3VNWC02MnVKRVpSaGMyLUcyb0drYU9fSHZXR0tCOHZBY043dQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWW1kMC0zajFLSTZFd1JHWnVpQVhqN214TThwTl9PZzd4Rl8wZHdCM3pGVTlyeXRTaXRsRDFSb2F2Mi03MmNrUDAzYkhfWFUzU29ucEdFcERMWnAyTXVCV0VXYmtPVDlBdk1sOG5uV0U2ck04b3M1UXE3TDNucm0zSmgtLWxiUDVBZzdWYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sd3ZteE9QQlQ2a0tUclBOTlZ2RTRWWTZ3cE9YaVZJMkVXZlBOVWhuVzl4NGE2UGpCRG5KZ05sRWQtWFVuTG5jNTBSckI?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHlRVUhERVBsT09ZRnJIeFhfbS1pU1BTekptajNlZVNhTlIyQ1BLeWhTbWl0QkgybTdBVUUydWFaLUlsdVZTaC1UNUowTWR3NXVZTDlLZFcyWEtEM0k3dGZVemZ6YjhGTV9TQ0VNRC1yQmhJeFN5clVsX1NMTC1CM2RVVkp0Zw?oc=5",
     "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
     "https://www.federalregister.gov/documents/2026/12/15/2026-25486/agency-information-collection-activities-extension-e-allegations",
     "https://www.federalregister.gov/documents/2026/12/11/2026-25199/approval-of-sgs-north-america-inc-baton-rouge-la-as-a-commercial-gauger",
@@ -173,15 +185,15 @@
     "https://www.federalregister.gov/documents/2026/12/07/2026-24722/oil-country-tubular-goods-from-austria-taiwan-and-united-arab-emirates-scheduling-of-the-final-phase",
     "https://www.federalregister.gov/documents/2026/12/04/2026-24658/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
     "https://en.sse.net.cn/indices/scfinew.jsp#2026-12-25",
+    "https://sellercentral.amazon.com/seller-forums/discussions/t/862bda9b-067f-42b7-89ee-4f1163f9b8db",
+    "https://sellercentral.amazon.com/seller-forums/discussions/t/747fa228-8b28-4949-b3b1-0c6b94e6e65c",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGFRRVNEc292dURtYnAwaWJ1ekhiaDh4a1VZRVdWS2hIYk5XNi1uR1BRT01iLWdhU3NZc0lHcFItdWhMbExzQS1iNXNmVUZFZkI0MmJRek1ueXgxMmRNdXFzTFgyRkNsZGlORkRDMEJNUkIxVTlpOEhFMm85S2pMRV9GajlKcGVickRyMw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa3gtT09rcTlZT3NVMnFfQ2szNmNBSnVHWF9yS2VVbzJ5OXNrVnhPeW0xcmV6aHIyTXhzVFBNWVREYXppc25FblFYTHpRdTNNUDRhZms4YlBEa0k0UXN6N2t4RDBXQ1FqVmpfTS0xd3pWdVVjMWVjZVhkRDlsTUZRempyUFJoR195RmdfMQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQUxIMUpIUEFSVjdQVm55N09sUTlKRGNURTVZa3JmbkFPZk1WWWNfYi03Y1VPTFRNa2Q0UVoyX1B1YUZHZmJoNFcwQlltX0xrRTNWc20wSm9MZDc5NVBCdFBXakNMQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWW1kMC0zajFLSTZFd1JHWnVpQVhqN214TThwTl9PZzd4Rl8wZHdCM3pGVTlyeXRTaXRsRDFSb2F2Mi03MmNrUDAzYkhfWFUzU29ucEdFcERMWnAyTXVCV0VXYmtPVDlBdk1sOG5uV0U2ck04b3M1UXE3TDNucm0zSmgtLWxiUDVBZzdWYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sd3ZteE9QQlQ2a0tUclBOTlZ2RTRWWTZ3cE9YaVZJMkVXZlBOVWhuVzl4NGE2UGpCRG5KZ05sRWQtWFVuTG5jNTBSckI?oc=5",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbW1DTTh1OExqX0pfZ3RNRTBiUHRKQjhwdkRlQ2dEN3NhWld3eFV4enV3UDNDTzFUNWx4ckJFTmY5Vl9oaThaV0N6MXl0NERhNDVITS1aOHVpZkJHWEo5MzByVW1kNmxreWxhbjAwdzZ6V1k3S3ZLWjBjX1k3WnQ3a2VCU09UUldIMjU3QXR4VjN4VzR5a25tQVRUazlMYWwyUlU4Y1VXVXdibDNRUXF0cGxZX05wdEh5bm5BdWs4YXFVcTdEcHRUYWVfeF9LRzVfel83dThvVENJT3hkNmpGazZHOEs5RnZsQWU4a1dDbVHSAfYBQVVfeXFMT2VHVHFyQXNTOUJGb0ZvbnhpbkxBRFRseEdibGp4TERkMXJ3N0R2SDY2SjBLeWY1b19jNE1jdnQ5eDVaMFpBTUx5UGU5czJ6Y3FfVFl6M0FTdG9WTDdHNGEwSlZNenQxT1VQRS1Ud1ZrOGlReTNybHAxODRHOG9CY01meDlwTkdVVGd4N3NUUFMwdkQ5d2huNmRhVlVuMXRQQmtQa3Z2bTk1YUZvckdtVnNCT2Z5M2VwNXB5Mlg3TW9ITGRFcFNKSTRpZ3dCZU9jbFJCYWlDNUJ5NC1rZm01V3I3REptcC1ndU1POXViMVM3UjZLZHFR?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fbUo2NmRoVW9lcl80WjBuTS1oTzc0aGJYWHhoZXdUa2RNcERzVXFLRVY1b3RNM1FhZWRV?oc=5",
-    "https://www.maersk.com/news/articles/2026/12/15/gemini-cooperation-east-west-network-optimisation",
-    "https://www.maersk.com/news/articles/2026/12/09/maersk-cimc-wetrans-logistics-joint-venture-tianjin-china",
-    "https://www.maersk.com/news/articles/2026/12/08/latin-america-market-update-december",
-    "https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december",
-    "https://www.maersk.com/news/articles/2026/12/02/europe-market-update-december",
-    "https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december",
-    "https://www.maersk.com/news/articles/2026/11/30/maersk-ikea-partner-electrify-hinterland-transports-spain",
     "https://www.maersk.com/news/articles/2026/12/23/sabah-port-weight-limitations-and-overweight-charge-billing",
     "https://www.maersk.com/news/articles/2026/12/24/pss-reduction-south-america-to-europe",
     "https://www.maersk.com/news/articles/2026/12/24/rate-increase-announcement-far-east-to-north-europe",
@@ -1987,19 +1999,7 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZ2NrTUhKMFE4dzNCa24tdVRqNmhpN2pmQ2hWSXpCakRFMk1rVXM5QWduQWZOalRrdmFTOVZlRUJzNFJpbWNDOHowRTdONkV4X18xNnFB?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zZ09vVHNoYUZNZUl4V0pJcHdwRXNibUZraTR2alBIVW45Y0NHODh3WThfQU5sdHF0eDhaVVJVUnZWTi1MTlhMU09iQ0VteFlmRXRLQ2x3?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTYmN5MXp4Vi1TS2hGSU5NNFdFZlYtMHdPaTgwVkU0ek5WQ2VDWTJ3eFgwYWdxazJ2cS1PaUJZdVBFUVdOTGJydlNfNkZ5QmFRNlJFRFZuVHJRdHRLakhNNnpEaGxUX3VSMUM1ejFpMGhDNnRLNTJVUw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejJCYTI4U1pVNXRoQ3lBUHFKaml4RTJ5eFVaNVl1MkNjeHJDQmxHdXM4aEF2MnVSVnRJX3ZEdDJaSkFiN3h5NkJrVGR1OWdYTWRUQkRabFg4eXBWTXhPS0dpRzJlYlpfQ3RZSGh5SjMwaWZmZ21lMC1ReUt4VkliMzJZWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBldnlIdjhEZWZRbkhFYmRYYmR2UEhBQW93S0VMdkJuWjRIUkw5UEdPUmNSNzNaOHVmdmVsakFPMjBFOVB5S012cFFUWUhzNXZENDFPNzM2UzE3SzczMGpIX0xWMmgtbFowQWdrM3hqRlk1cW8yUlE?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGNIQ0hWbE1yN1J3V3J5N0piSHY4ckwtdW8xYkpYY0V2VUpMc2NKRFNRRFVyTkxvQlpzTGtmNnc5cmVjdUlsMUtZdlVvc2ZLRnlJdGVCYjFxSU9JMzJ5Nl9WVTktSHo5Q1doR2VzZWxNRFZWaDV6S3gxVTRLUVBBR2tuSXZQcGIwR1hEald2QkU?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FRmhwUllweTczWjhkek1rMlFPOF9UVXh1N3VRMkt0ZmdFY0RhTThKdE8wMFcyOURmNXNTekszMUNjdzNTVTBWMWIxQUEtUTE1MVgtblFB?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZOGk1RVFCNkZQRHpLb2JzS2xXOWo2cjUyZ0hOdmxMQklXS0V6c1hHV3ZDcVpjalhYbmxZb3J2SE9GNDc1dVkwWkhhTTNOQVZXckhiUkxn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qb1hhQUdrenBvelhNbEhXcnF3VmhFcDRUQnhGUUJDN3FUSExuRVZ5QTczbFVLMTBzTl9YNDNaT2JIZk9yNjJKZDFIblI5b3dSbjlGV29n?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ndUJLY1dkdDFheWVtaXFmaEJra2c2Z2FCVjZVNjZ3TG5rc3RkSGx4RE5jdVBGY3dOR0cxa1ZZQWlJVFU1ZGFoZHJmOWhaN2c5SzlOVHp3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XREQ0MDlXeEZ3RlktZFp6ak5HMnA3M2hzYjJNLVNCU1k2TGw2M0t5cmRKejB4RHhtbW9NcndsUF9ROExNRVpZTVlEXzREQmw4T2Z1eHZn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3VlY4MDd5aFVMQ2c2ZVVnMTd3VHV4cnE3VDh0bGFLQVd5ZUVPMDJydzdtanQ1VzlVa09ITDN2ei1NbTZJRVB2MW1KNWxkbEhYRTVYS1pB?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rWjlHdGx2Qy0ycUNMME1jNmZrRmpRUktZWFJBbHZSQ0swUUdEWEhvdXc2c1lITDZ0Um5jaGRtb3NqcjJsRFhvTXlTNXRSTDFqY3B0eEh3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QQUo3RW5SeDRmY1dxOUxZUmtxYjFtUlZNUWNzZlhrd0JPSFdRaVhBTDdUcWxJZExoc0RTQTBnT1p3b0pRdkROZjlGWXRnQ05URDNRU0NR?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRF9Kd2lTTmg4dDhyX3RPcGlhY0lDUkJZcE5uaURUMGEtckZqaGNPTFRUVGlKVnJVYWxNN3RkN2R5dWNWMnJNZDhpb05VZ1R0TlFrcW1n?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwWTY3akRZOUdRSUJMVU0tRWJoRURuVkp5SHVYNGl3cG96azVETTNmaWRleDJCRTZsRWRRVEhQZ1E3MjNVNkRIdFFIR3JiV2p1NHRTdklR?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejJCYTI4U1pVNXRoQ3lBUHFKaml4RTJ5eFVaNVl1MkNjeHJDQmxHdXM4aEF2MnVSVnRJX3ZEdDJaSkFiN3h5NkJrVGR1OWdYTWRUQkRabFg4eXBWTXhPS0dpRzJlYlpfQ3RZSGh5SjMwaWZmZ21lMC1ReUt4VkliMzJZWQ?oc=5"
   ],
   "initializedSources": [
     "amazon",
@@ -2023,12 +2023,12 @@
     "federal-register-ustr",
     "amazon-ads"
   ],
-  "lastRun": "2026-12-28T08:02:03.809Z",
+  "lastRun": "2026-12-29T08:17:51.863Z",
   "sourceStatus": [
     {
       "id": "amazon",
       "ok": true,
-      "count": 3,
+      "count": 1,
       "error": null
     },
     {
@@ -2052,7 +2052,7 @@
     {
       "id": "discovery-amazon",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -2106,7 +2106,7 @@
     {
       "id": "maersk",
       "ok": true,
-      "count": 0,
+      "count": 11,
       "error": null
     },
     {
@@ -2118,7 +2118,7 @@
     {
       "id": "discovery-logistics",
       "ok": true,
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
